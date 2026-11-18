@@ -64,6 +64,13 @@
     background:#c9a24a; color:#3a2414; border:2px solid #6e1f1f; box-shadow:0 3px 0 #8a6a3a;
     font-family:'Cinzel', serif; font-size:17px; font-weight:600; }
   a.don:active { transform: translateY(2px); box-shadow:0 1px 0 #8a6a3a; }
+  a.contact { display:block; text-decoration:none; margin:4px 0 6px; padding:13px 16px; border-radius:4px;
+    background:#3a2414; color:#f6e7c4; border:2px solid #c9a24a; box-shadow:0 3px 0 #1f130a;
+    font-family:'Cinzel', serif; font-size:17px; font-weight:700; letter-spacing:.03em; }
+  a.contact:active { transform: translateY(2px); box-shadow:0 1px 0 #1f130a; }
+  .adresse { font-size:16px; margin:0 0 4px; }
+  .copier { cursor:pointer; background:none; border:none; color:#6e1f1f; text-decoration:underline;
+    font-family:'EB Garamond', Georgia, serif; font-weight:600; font-size:15px; padding:2px 4px; }
 </style>
 </head>
 <body>
@@ -85,6 +92,8 @@
     <a class="bouton" href="https://www.facebook.com/share/1A91aoZnRS/">Facebook<small>Janot &amp; Diana</small></a>
     <a class="bouton" href="https://www.instagram.com/janot_le_menestrel/">Instagram<small>@janot_le_menestrel</small></a>
     <a class="bouton" href="https://www.instagram.com/hopeveryfp_/">Instagram<small>@hopeveryfp_</small></a>
+    <a class="contact" id="contact" href="#accueil">Nous contacter</a>
+    <p class="adresse"><span id="adr"></span> <button class="copier" id="copier" type="button">Copier l’adresse</button></p>
     <div class="filet" style="margin-top:22px"></div>
     <button class="info" data-vue="menestrel">Qu’est-ce qu’un ménestrel&nbsp;?</button>
     <button class="info" data-vue="contrafactum">Qu’est-ce qu’un contrafactum&nbsp;?</button>
@@ -118,6 +127,19 @@
       if(v==='accueil'){location.hash='accueil';}else{location.hash=v;}});});
     window.addEventListener('hashchange',function(){montre(location.hash.slice(1)||'accueil')});
     montre(location.hash.slice(1)||'accueil');
+  </script>
+  <script>
+    (function(){
+      var u=['henry','jeannoel'].join('.'), d=['gmail','com'].join('.'), a=u+String.fromCharCode(64)+d;
+      var l=document.getElementById('contact');
+      l.href='mai'+'lto:'+a+'?subject='+encodeURIComponent('Contact depuis le site Janot & Diana');
+      document.getElementById('adr').textContent=a;
+      var b=document.getElementById('copier');
+      b.addEventListener('click',function(){
+        try{navigator.clipboard.writeText(a).then(function(){b.textContent='Adresse copiée !';},function(){b.textContent=a;});}
+        catch(e){b.textContent=a;}
+      });
+    })();
   </script>
 </body>
 </html>
