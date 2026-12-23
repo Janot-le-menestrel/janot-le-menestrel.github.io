@@ -51,9 +51,6 @@
     background: rgba(255,248,230,.55); color:#6e1f1f; border:1.5px solid #8a6a3a;
     font-family:'EB Garamond', Georgia, serif; font-weight:600; font-style:italic; font-size:18px; }
   .carnet { margin:24px 0 0; padding:16px 16px 14px; border:1.5px solid #8a6a3a; border-radius:4px; background: rgba(255,248,230,.45); font-size:17px; line-height:1.45; }
-  .formules { text-align:left; }
-  .formules h2 { text-align:center; }
-  .formules p { margin:10px 0; }
   .carnet h2 { font-family:'Cinzel', serif; font-weight:700; color:#6e1f1f; font-size:17px; margin:0 0 6px; }
   .prix { font-family:'Cinzel', serif; font-weight:700; color:#6e1f1f; }
   .vue { display:none; }
@@ -82,7 +79,7 @@
     <img class="lyre blason" src="blason.png" alt="Blason de Contrafacta">
     <h1>Contrafacta</h1>
     <p class="sous">Musique néo-médiévale et pirate</p>
-    <p class="intro">Contrafacta, ce sont des ménestrels qui jouent en duo ou en trio. Comme au Moyen Âge, nous prenons des airs que tout le monde connaît pour y mettre nos propres paroles&nbsp;: des histoires de routes, de tavernes et de pirates, à chanter tous ensemble.</p>
+    <p class="intro">Un trio de ménestrels du bas Moyen&nbsp;Âge&nbsp;: trois musiciens et deux voix.<br>Janot, Christian et Diana.</p>
     <div class="filet"></div>
     <section id="accueil" class="vue active">
     <a class="bouton" href="https://www.facebook.com/contrafacta.duo">Facebook<small>Contrafacta</small></a>
@@ -92,12 +89,10 @@
     <div class="filet" style="margin-top:22px"></div>
     <button class="info" data-vue="menestrel">Qu’est-ce qu’un ménestrel&nbsp;?</button>
     <button class="info" data-vue="contrafactum">Contrafacta, ça veut dire quoi&nbsp;?</button>
-    <div class="carnet formules">
-      <h2>Duo ou trio&nbsp;: à vous de choisir</h2>
-      Contrafacta s’adapte à votre événement et à votre budget&nbsp;:
-      <p><strong>En duo</strong> (Janot &amp; Diana)&nbsp;: flûte, guitare, tambour et deux voix. Idéal pour les tavernes, les marchés, les déambulations et les événements à budget serré.</p>
-      <p><strong>En trio</strong> (avec Christian)&nbsp;: une guitare et une voix en plus, pour un son plus riche et plus de chansons à reprendre en chœur. Parfait pour les festivals, les fêtes médiévales et les concerts sur scène.</p>
-      Contactez-nous pour en parler&nbsp;: nous vous proposerons la formule la plus adaptée à votre fête.
+    <button class="info" data-vue="univers">Découvrir nos deux autres univers</button>
+    <div class="carnet">
+      <h2>Sur votre fête</h2>
+      Trois concerts d’une demi-heure par jour, aux endroits que vous nous indiquez, et une chasse au trésor gratuite entre les concerts.
     </div>
     <div class="carnet">
       <h2>Notre carnet de ménestrels</h2>
@@ -115,11 +110,17 @@
       <p>En 1321, à Paris, ils fondent leur corporation, dirigée par un chef au titre étonnant&nbsp;: le roi des ménestrels. Et ce titre a traversé les siècles… La suite se trouve dans notre carnet.</p>
       <button class="info retour" data-vue="accueil">← Retour</button>
     </section>
+    <section id="vue-univers" class="vue texte">
+      <h2>Nos deux autres univers</h2>
+      <p><strong>Le voyage extraordinaire</strong><br>Un univers rétro à la Jules Verne (steampunk), où nos ménestrels embarquent pour une autre époque.</p>
+      <p><strong>Les pirates</strong><br>Des chansons de marins et de flibustiers, à reprendre tous ensemble.</p>
+      <button class="info retour" data-vue="accueil">← Retour</button>
+    </section>
     <section id="vue-contrafactum" class="vue texte">
       <h2>Contrafacta, ça veut dire quoi&nbsp;?</h2>
       <p><strong>Contrafacta</strong> est le pluriel de <em>contrafactum</em>.</p>
-      <p>Au Moyen Âge, les ménestrels prenaient des airs que tout le monde connaissait et y mettaient de nouvelles paroles&nbsp;: pour raconter les nouvelles du royaume, se moquer des puissants ou faire rire toute la taverne. C’est ce qu’on appelait le contrafactum.</p>
-      <p>Cette tradition, nous la faisons revivre&nbsp;: des mélodies que vous connaissez par cœur, habillées de nouveaux textes pleins d’histoire, d’aventure et d’humour. Voilà pourquoi nous nous appelons Contrafacta&nbsp;!</p>
+      <p>Au Moyen Âge, les musiciens reprenaient des airs connus pour y poser de nouvelles paroles&nbsp;: c’était le <em>contrafactum</em>.</p>
+      <p>Nous gardons un fil avec la chanson d’origine, puis nous l’emmenons ailleurs&nbsp;: des mélodies que vous connaissez, habillées de nouveaux textes pleins d’histoire, d’aventure et d’humour, aux sonorités d’inspiration médiévale.</p>
       <button class="info retour" data-vue="accueil">← Retour</button>
     </section>
   </main>
